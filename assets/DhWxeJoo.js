@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{m as e,p as t}from"./Dpo71-sy.js";import{E as n,_ as r,j as i}from"#entry";var a=i({disabled:Boolean,modelValue:{type:Boolean,default:null},...t()},`VHover`),o=n()({name:`VHover`,props:a(),emits:{"update:modelValue":e=>!0},setup(t,n){let{slots:i}=n,a=r(t,`modelValue`),{runOpenDelay:o,runCloseDelay:s}=e(t,e=>!t.disabled&&(a.value=e));return()=>i.default?.({isHovering:a.value,props:{onMouseenter:o,onMouseleave:s}})}});export{o as t};

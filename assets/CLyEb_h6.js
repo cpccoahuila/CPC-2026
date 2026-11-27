@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{A as e,E as t,Qt as n,Rn as r,g as i,j as a,x as o,zn as s}from"#entry";import{ct as c,ht as l,lt as u}from"./Dpo71-sy.js";var d=a({fluid:{type:Boolean,default:!1},...e(),...c(),...l()},`VContainer`),f=t()({name:`VContainer`,props:d(),setup(e,t){let{slots:a}=t,{rtlClasses:c}=i(),{dimensionStyles:l}=u(e);return o(()=>n(e.tag,{class:r([`v-container`,{"v-container--fluid":e.fluid},c.value,e.class]),style:s([l.value,e.style])},a)),{}}});export{f as t};
